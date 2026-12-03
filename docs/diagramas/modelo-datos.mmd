@@ -1,0 +1,61 @@
+erDiagram
+  test_sessions ||--o{ telemetry_events : "session_id"
+  test_sessions ||--o{ aurelio_queries : "session_id"
+  test_sessions ||--o| student_leads : "session_id"
+  test_sessions ||--o{ error_logs : "session_id"
+  auth_users ||--o| admins : "user_id"
+  test_sessions {
+    bigint id PK
+    text session_id UK
+    timestamptz started_at
+    timestamptz completed_at
+    text status
+    text device_type
+    text selected_domain
+    jsonb ranked_careers
+    text top_career
+    int total_duration_seconds
+  }
+  telemetry_events {
+    bigint id PK
+    text session_id
+    text event_name
+    text step
+    jsonb payload
+  }
+  aurelio_queries {
+    bigint id PK
+    text session_id
+    text career_key
+    text query_text
+    text source
+  }
+  student_leads {
+    bigint id PK
+    text session_id
+    text full_name
+    text institution
+    text phone
+    text email
+    text preferred_career
+  }
+  error_logs {
+    bigint id PK
+    text session_id
+    text error_message
+    text url
+  }
+  admins {
+    uuid user_id PK
+  }
+  aurelio_cache {
+    text key PK
+    text answer
+    text model
+    text kb_version
+    text career_key
+  }
+  auth_users {
+    uuid id PK
+    text email
+  }

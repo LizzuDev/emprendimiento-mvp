@@ -12,7 +12,7 @@ Orienta PUCE usa Supabase para tres cosas:
 
 | Archivo | Para qué |
 |---|---|
-| `supabase/migrations/20261127000000_esquema_inicial.sql` | Crea las 6 tablas, índices, funciones y permisos (RLS). |
+| `supabase/migrations/20261127000000_esquema_inicial.sql` | Crea las tablas, índices, funciones y permisos (RLS). |
 | `supabase/migrations/20261127150000_is_admin_solo_autenticados.sql`, `20261127170000_aurelio_cache.sql` | Ajuste de permisos y caché de respuestas de Aurelio. Ejecutarlas después de la inicial. |
 | `supabase/config.toml` | Configura la Edge Function como pública (sin JWT). |
 | `supabase/functions/aurelio-chat/index.ts`, `context.ts`, `knowledge/` | Código y datos oficiales de Aurelio. |

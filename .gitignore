@@ -1,8 +1,13 @@
 # Variables de entorno y claves (nunca se suben)
 .env
 .env.*
+!.env.example
+supabase/.env
 *.key
 *.pem
+*.jks
+*.keystore
+*.p12
 
 # Sistema operativo
 .DS_Store
@@ -30,3 +35,6 @@ supabase/.temp/
 .cache/
 __pycache__/
 *.pyc
+
+# Compilaciones (la versión actual no compila; dist/ queda solo como archivo de la v0 en React)
+build/

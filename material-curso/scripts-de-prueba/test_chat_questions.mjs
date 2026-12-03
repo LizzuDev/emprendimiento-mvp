@@ -1,6 +1,6 @@
-﻿import { getAurelioContextualAnswer } from '../js/aurelioBot.js';
-import { formatAurelioMessage } from '../js/chatFormat.js';
-import { ALL_CAREERS_CATALOG } from '../js/data/vocationalData.js';
+﻿import { getAurelioContextualAnswer } from '../../js/aurelioBot.js';
+import { formatAurelioMessage } from '../../js/chatFormat.js';
+import { ALL_CAREERS_CATALOG } from '../../js/data/vocationalData.js';
 
 const career = { ...ALL_CAREERS_CATALOG.enfermeria, faculty: 'Facultad de Enfermería' };
 const qs = ['hola', 'Gracias!', 'cuanto gana un enfermero', 'que hace un profesional', 'donde queda la universidad',
