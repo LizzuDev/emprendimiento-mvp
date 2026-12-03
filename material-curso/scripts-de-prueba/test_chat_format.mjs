@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { formatAurelioMessage, escapeHtml } from '../js/chatFormat.js';
+import { formatAurelioMessage, escapeHtml } from '../../js/chatFormat.js';
 
 const t = (name, fn) => { fn(); console.log('OK  ', name); };
 

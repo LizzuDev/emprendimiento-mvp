@@ -1,4 +1,4 @@
-import { ALL_CAREERS_CATALOG } from '../js/data/vocationalData.js';
+import { ALL_CAREERS_CATALOG } from '../../js/data/vocationalData.js';
 
 const keys = Object.keys(ALL_CAREERS_CATALOG);
 console.log(`Total careers in catalog: ${keys.length}`);

@@ -1,5 +1,5 @@
-import { getAurelioContextualAnswer } from '../js/aurelioBot.js';
-import { ALL_CAREERS_CATALOG } from '../js/data/vocationalData.js';
+import { getAurelioContextualAnswer } from '../../js/aurelioBot.js';
+import { ALL_CAREERS_CATALOG } from '../../js/data/vocationalData.js';
 
 const enfermeria = ALL_CAREERS_CATALOG.enfermeria;
 const admin = ALL_CAREERS_CATALOG.administracion_empresas;

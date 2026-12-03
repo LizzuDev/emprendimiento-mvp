@@ -1,0 +1,29 @@
+flowchart TB
+  subgraph Usuarios
+    U["Estudiante<br/>(celular o PC)"]
+    A["Administrador<br/>(equipo / Admisiones)"]
+  end
+  subgraph Frontend["Sitio web estático · Render / GitHub Pages"]
+    W["index.html · test.html<br/>HTML + CSS + JavaScript puro<br/>Motor local de Aurelio con datos oficiales PUCE"]
+    P["admin.html<br/>Panel de métricas"]
+  end
+  subgraph Supabase["Supabase (plan gratuito)"]
+    DB[("Postgres<br/>7 tablas + RLS")]
+    AU["Auth<br/>(login del panel)"]
+    F["Edge Function<br/>aurelio-chat"]
+  end
+  subgraph Externos["Servicios externos"]
+    G["Groq · gpt-oss"]
+    GM["Google Gemini<br/>(respaldo)"]
+    C["Microsoft Clarity<br/>(analítica)"]
+  end
+  U -->|HTTPS| W
+  A -->|HTTPS| P
+  W -->|"solo INSERT<br/>(clave publicable)"| DB
+  W -->|"preguntas complejas"| F
+  P --> AU
+  P -->|"SELECT / DELETE<br/>(solo admins)"| DB
+  F -->|caché| DB
+  F -->|"clave secreta"| G
+  F -.-> GM
+  W -.-> C

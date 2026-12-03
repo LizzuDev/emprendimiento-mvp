@@ -1,4 +1,4 @@
-import { ALL_CAREERS_CATALOG } from '../js/data/vocationalData.js';
+import { ALL_CAREERS_CATALOG } from '../../js/data/vocationalData.js';
 
 const firstKey = Object.keys(ALL_CAREERS_CATALOG)[0];
 console.log('Sample career key:', firstKey);

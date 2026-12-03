@@ -1,4 +1,4 @@
-import { DOMAIN_DATA } from '../js/data/vocationalData.js';
+import { DOMAIN_DATA } from '../../js/data/vocationalData.js';
 
 console.log("=== AUDITORÍA DE BANCO DE PSICOLOGÍA Y TOP 3 ===");
 

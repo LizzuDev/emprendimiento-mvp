@@ -23,5 +23,6 @@ Este archivo registra cómo el equipo usa herramientas de inteligencia artificia
 | Claude (Anthropic) | Landing page | Construir la landing page del pitch a partir de la plantilla Landed de HTML5 UP. | Revisión visual en computadora y celular. | A. Flores |
 | Gemini (Google) | Documentación | Completar y corregir la Ficha Control 1 y el documento técnico en Google Docs. | Lectura completa del equipo antes de entregar. | Equipo |
 | ChatGPT (OpenAI) | Apoyo general | Resolver dudas puntuales y revisar redacción. | Revisión humana de cada respuesta antes de usarla. | Equipo |
+| Claude (Anthropic) | Entrega a Fe y Alegría (RDA 3) | Reordenar el repositorio, crear `.env.example`, `database/` (esquema y datos ficticios), diagramas, capturas, manual de usuario y README según la guía técnica de entrega. | Revisión del PR por el equipo; SQL probado en Postgres local; capturas tomadas de la app real. | Equipo |
 
 > Cada integrante agrega una fila cuando use una herramienta de IA en una tarea nueva.
